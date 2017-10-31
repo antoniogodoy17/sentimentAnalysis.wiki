@@ -1,4 +1,4 @@
-#PROCEDIMIENTO:
+# Pasos a seguir:
 1. Crear cuenta en Twitter (celular es necesario).
 2. ingresar a apps.twitter.com.
 3. Dar click en my apps y crear nueva app.
