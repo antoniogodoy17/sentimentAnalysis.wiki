@@ -1,4 +1,4 @@
-#PASOS:
+#PROCEDIMIENTO:
 1. Crear cuenta en Twitter (celular es necesario)
 2. ingresar a apps.twitter.com
 3. Dar click en my apps y crear nueva app
@@ -9,3 +9,6 @@
 	* __Consumer Secret (API Secret):__ CAwh4O9oXzsWznxR0ErsGKvkGDx66Nl1jMTuuPXaBM0Hv6q090
 	* __Access Token:__ 919998032938012672-kgFsvZRar2zfJjkwptVUMT1Zm9cqDYz
 	* __Access Token Secret:__ 5bAsULotAzmN9Hu9yQC2SOBJUdP9Ebv0xZZ9fQshA4HDe
+7. Realizar autenticación de la aplicación con la función `setup_twitter_oauth()`
+8. Obtener la credencial utilizando la función `OAuthFactory$new()`
+9. Extracción de tweets con la función `searchTwitter()`
