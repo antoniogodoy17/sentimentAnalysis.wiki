@@ -16,4 +16,4 @@
 11. Generar nube de palabras.
 
 #Palabras positivas y negativas
-https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html
+https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html#lexicon
