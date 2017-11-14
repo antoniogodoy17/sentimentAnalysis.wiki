@@ -14,3 +14,6 @@
 9. Extracción de tweets con la función `searchTwitter()`.
 10. Limpieza de tweets.
 11. Generar nube de palabras.
+
+#Palabras positivas y negativas
+https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html
