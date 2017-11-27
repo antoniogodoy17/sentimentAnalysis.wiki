@@ -33,7 +33,7 @@
 * __tm:__ Librería enfocada en la implementación de text mining, requerida para realizar la limpieza de los tweets.
 * __wordcloud:__ Librería que permite crear una nube de palabras con mayor frecuencia de aparición en un conjunto de datos
 * __RColorBrewer:__ Librería que permite utilizar paletas de colores en la graficación de nubes de palabras.
-* __RTextTools:__ Librería utilizada como base para la función creada _createMatrix()_ (_create_matrix_ de RTextTools)
+* __RTextTools:__ Librería utilizada como base para la función creada `createMatrix()` (_create_matrix_ de RTextTools)
 
 # REQUERIMIENTOS:
 * __Opinion/sentiment Lexicon:__ Obtenido de _https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html#lexicon_
